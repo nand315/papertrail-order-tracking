@@ -70,4 +70,4 @@ I used AI to scaffold the workspaces, write the initial NestJS/Prisma/React code
 - `api/scripts/db-setup.js` and `prisma-generate.js` trigger a harmless Node 24 `DEP0190` warning when invoking `.cmd` shims on Windows.
 - `Today's 10` does not yet deduplicate likely duplicates or cap blocked `ON_HOLD` / `SUBMITTED` items.
 
-**Time spent:** ~30 minutes of initial AI-assisted implementation and verification (excluding final manual walkthrough and screen recording).
+**Total Time Spent: ~4 hours** — Approximately 1 hour 15 minutes reviewing the assignment brief and studying NestJS/Prisma documentation, 30 minutes on AI-assisted implementation and automated verification, 1 hour on manual testing, debugging, and code review, 45 minutes preparing the README and documentation, and 30 minutes recording and reviewing the final walkthrough.
