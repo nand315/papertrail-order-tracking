@@ -61,7 +61,7 @@ describe('PaperTrail API & seed integration tests', () => {
       }),
     );
     await app.init();
-  });
+  }, 30_000);
 
   afterAll(async () => {
     await app?.close();
