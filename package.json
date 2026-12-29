@@ -1,0 +1,17 @@
+{
+  "name": "papertrail",
+  "private": true,
+  "workspaces": [
+    "api",
+    "web"
+  ],
+  "scripts": {
+    "db:setup": "npm run db:setup --workspace=api",
+    "dev": "npm run db:setup --workspace=api && concurrently -n api,web -c blue,green \"npm run start:dev --workspace=api\" \"npm run dev --workspace=web\"",
+    "test": "npm test --workspace=api",
+    "build": "npm run build --workspace=api && npm run build --workspace=web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
